@@ -1,0 +1,30 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<title>NASA Antimatter Cannon</title>
+<style>
+  body { background: #0b0f19; color: #38bdf8; font-family: monospace; text-align: center; padding-top: 50px; }
+  button { padding: 15px 30px; background: #ef4444; color: #fff; font-size: 20px; font-weight: bold; border: none; border-radius: 8px; cursor: pointer; }
+  button:hover { background: #dc2626; }
+</style>
+</head>
+<body>
+  <h1>NASA ANTIMATTER ATOMIC CANNON</h1>
+  <p>Status: <span id='status' style='color:#facc15;'>Standby</span></p>
+  <button onclick='fireCannon()'>FIRE CANNON</button>
+  <p id='log' style='margin-top: 20px;'></p>
+  <script>
+    function fireCannon() {
+      document.getElementById('status').innerText = 'CHARGING...';
+      document.getElementById('status').style.color = '#ef4444';
+      setTimeout(() => {
+        document.getElementById('status').innerText = 'FIRED! 💥';
+        document.getElementById('status').style.color = '#22c55e';
+        document.getElementById('log').innerText = 'Containment field holding at 99.8%. Sector 7 vaporized successfully.';
+      }, 1200);
+    }
+  </script>
+</body>
+</html>
+```
